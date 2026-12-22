@@ -21,6 +21,8 @@ Then open http://localhost:8000.
 | `index.html` | The page, its styles and the smaller demos |
 | `sea.js` | The 3D scene |
 | `sea.jpg` | Shown instead when a device cannot run WebGL |
+| `pradeep.webp`, `pradeep.jpg` | The photo, with a JPEG for older browsers |
+| `social.jpg` | The preview image shown when the page is shared |
 | `three.min.js` | Three.js r149, MIT licence |
 | `archivo.woff2` | Archivo font, SIL Open Font License |
 
