@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<title>Pradeep G, DevOps engineer</title>
+<meta name="description" content="Pradeep G is a DevOps engineer working with Google Cloud, Kubernetes, CI/CD and PostgreSQL. Based in Chennai, immediate joiner.">
+<meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#cbe4fb">
+<link rel="preload" href="archivo.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+@font-face{font-family:Archivo;src:url(archivo.woff2) format("woff2");font-weight:400 800;font-stretch:100% 125%;font-display:swap}
+:root{color-scheme:light;--sky:#cbe4fb;--ink:#0d1a45;--soft:#4a5680;--blue:#2446e8;--hot:#ff6a1a;--line:#d5dcec}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:70px}
+body{margin:0;background:#fff;color:var(--ink);font:400 17px/1.6 Archivo,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3,p,dl,dd,ul{margin:0}
+h1,h2,.fig,.big{font-weight:800;font-stretch:122%;line-height:1.02;letter-spacing:-.025em;text-wrap:balance}
+h1{font-size:clamp(35px,5.7vw,76px)}h2{font-size:clamp(30px,3.6vw,46px)}
+h3{font-size:22px;font-weight:700;font-stretch:108%;line-height:1.25}
+a{color:inherit}p{max-width:62ch}
+:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
+.in{max-width:1240px;margin:auto;padding-inline:max(4vw,18px)}
+.band{padding-block:clamp(64px,8vw,112px)}
+nav{position:sticky;top:0;z-index:5;background:var(--sky);display:flex;flex-wrap:wrap;justify-content:center;gap:0 28px;padding:6px 16px}
+nav a{display:inline-flex;align-items:center;min-height:44px;text-decoration:none;font-weight:500}nav a:hover{text-decoration:underline;text-underline-offset:6px;text-decoration-thickness:2px}
+header{background:var(--sky);text-align:center;padding-top:clamp(20px,3.4vw,48px)}
+header .sub{margin:16px auto 0;font-size:19px;line-height:1.5}
+#yard{display:block;width:100%;height:clamp(380px,calc(100vh - 330px),720px);margin-top:-6px;-webkit-mask:linear-gradient(#0000,#000 14%);mask:linear-gradient(#0000,#000 14%);touch-action:pan-y;cursor:grab;user-select:none;-webkit-user-select:none}
+#yard.off{background:url(sea.jpg) center/cover}
+.ctl{display:flex;flex-wrap:wrap;justify-content:center;gap:10px;padding:22px 16px 0}
+button{font:600 16px/1.2 Archivo,system-ui,sans-serif;min-height:46px;padding:10px 20px;border:2px solid var(--ink);border-radius:6px;background:transparent;color:var(--ink);cursor:pointer;transition:transform .15s,background .15s,color .15s}
+button:hover{background:var(--ink);color:#fff;transform:translateY(-2px)}button:active{transform:none}
+button.main{background:var(--hot);border-color:var(--hot);color:#2a0f00}button.main:hover{background:#ff8440;color:#2a0f00}
+.status{min-height:5em;padding:14px 18px 0;position:relative;z-index:1;pointer-events:none}.status b{display:block;font-size:20px;font-stretch:115%;font-variant-numeric:tabular-nums}.status p{margin:2px auto 0}
+.nums{background:var(--blue);color:#fff}
+.nums .in{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:24px;padding-block:38px;text-align:center;line-height:1.35}
+.big{display:block;font-size:clamp(34px,5vw,64px);margin-bottom:6px;font-variant-numeric:tabular-nums}
+.about{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);background:#0a1512;color:#eef4f0}
+.about .pic{overflow:hidden;min-height:clamp(420px,52vw,720px);position:relative}
+.about img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 38%}
+.about .say{align-self:center;padding:clamp(36px,6vw,96px)}.about .say p{margin-top:20px;font-size:19px;color:#c3d0ca}
+.mid{text-align:center}
+article{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px clamp(32px,7vw,110px);align-items:center;padding-block:clamp(44px,6vw,80px);border-top:2px solid var(--ink)}
+.mid+article{margin-top:48px}article:nth-of-type(even) .left{order:2}
+article:last-child{padding-bottom:0}
+.fig{font-size:clamp(40px,6vw,82px)}.fig s{text-decoration:none;color:#7f8bb3}.fig small{font-size:.36em;font-weight:600;letter-spacing:0;color:var(--soft);font-stretch:100%}
+.cap{margin-top:10px;color:var(--soft)}.txt p{margin-top:12px;color:var(--soft)}
+.demo{margin-top:24px}.demo button{margin-top:10px}.hint{font-size:15px;color:var(--soft)}
+.lane{display:grid;grid-template-columns:56px minmax(0,1fr) 62px;gap:12px;align-items:center;margin-bottom:8px;font-variant-numeric:tabular-nums}
+.lane i{height:22px;background:#e6ebf7;border-radius:4px;overflow:hidden}.lane b{display:block;height:100%;background:#7f8bb3;transform-origin:left}.lane.now b{background:var(--hot);transform:scaleX(.012)}
+.lane output{text-align:right;font-weight:600}
+.nodes{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:8px;margin-bottom:14px}
+.nodes i{height:58px;border-radius:6px;border:2px dashed #b4bfdb;transition:background .3s,transform .3s,border-color .3s;transform:scale(.86)}.nodes i.on{background:var(--blue);border:2px solid var(--blue);transform:none}
+#when{font-weight:700}input[type=range]{width:100%;height:44px;accent-color:var(--hot);display:block;margin:0;cursor:pointer}
+.go{background:var(--sky)}
+.three{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:36px 48px;margin-top:44px}.three>div{display:flex;flex-direction:column;align-items:center}
+.three p{margin:10px 0 20px}.three button{margin-top:auto}
+.side{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,8fr);gap:32px clamp(32px,6vw,96px)}
+.side>h2{position:sticky;top:92px;align-self:start}
+dl div{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.5fr);gap:4px 28px;padding:18px 0;border-top:1px solid var(--line)}
+dl div:first-child{border-top:2px solid var(--ink)}
+dt{font-weight:650}dt span{color:var(--blue)}dd{color:var(--soft)}dd h3{color:var(--ink);font-size:20px}
+.lb{margin-bottom:36px}.lb svg{display:block;width:100%;height:auto}.lb .bar{display:flex;flex-wrap:wrap;gap:10px 20px;align-items:center;margin-top:12px}
+.blue{background:var(--blue);color:#fff}.blue :focus-visible{outline-color:#fff}
+.list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:40px 56px}.list p{margin-top:8px;color:#dfe6ff}
+.dom{margin-top:52px;padding-top:32px;border-top:2px solid #fff}.meter{display:grid;grid-template-columns:44px minmax(0,1fr) 54px;gap:12px;align-items:center;margin:18px 0;font-weight:650;font-variant-numeric:tabular-nums}.meter output{text-align:right}
+.meter i{height:26px;background:#1833b8;border-radius:5px;overflow:hidden}.meter b{display:block;height:100%;width:38%;background:#fff;transition:width .12s linear}.meter.full b{background:var(--hot)}
+#procs{list-style:none;padding:0;margin:0 0 18px;display:grid;gap:6px}#procs li{display:grid;grid-template-columns:minmax(0,1fr) 52px 88px;gap:12px;align-items:center;min-height:48px;padding:0 6px 0 14px;border-radius:6px;background:linear-gradient(90deg,#3f63ff var(--w),#1833b8 var(--w));font-variant-numeric:tabular-nums}
+#procs li.ops{background:#0d1a45}#procs li.off{opacity:.5}#procs button{min-height:44px;padding:6px 12px;border-color:#fff;color:#fff}#procs button:hover{background:#fff;color:var(--ink)}#procs button:disabled{opacity:.35;pointer-events:none}
+.dom .hint{color:#dfe6ff;margin-top:14px}
+.desk p{color:var(--soft)}.desk p+p{margin-top:18px}.desk b{color:var(--ink)}
+.repos{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:36px 56px}.repos a{text-decoration:none}
+.repos h3{color:var(--blue);text-decoration:underline;text-underline-offset:5px;text-decoration-thickness:2px}.repos a:hover h3{color:#b23c00}.repos p{margin-top:8px;color:var(--soft)}
+footer{background:var(--sky);text-align:center}footer p{margin:16px auto 0}
+#links{display:flex;flex-wrap:wrap;justify-content:center;gap:8px 30px;list-style:none;margin-top:28px;padding:0}
+#links a{display:inline-flex;align-items:center;min-height:44px;font-weight:650;font-size:19px;text-underline-offset:5px}
+@media(max-width:800px){article,.side,.about,.three,.list,.repos,dl div{grid-template-columns:minmax(0,1fr)}article:nth-of-type(even) .left{order:0}.side>h2{position:static}nav{gap:0 16px;position:static}.about .pic{min-height:115vw}.about img{object-position:50% 30%}.nums .in{grid-template-columns:repeat(2,minmax(0,1fr))}.big{font-size:clamp(28px,8vw,48px)}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important;animation:none!important}}
+</style></head><body>
+<nav aria-label="Main"><a href="#about">About</a><a href="#work">Work</a><a href="#deploys">Deploys</a><a href="#built">Built</a><a href="#experience">Experience</a><a href="#contact">Contact</a></nav>
+<header id="top">
+<div class="in"><h1>I'm Pradeep. I keep production afloat.</h1>
+<p class="sub">DevOps engineer in Chennai, handling platform, DevOps and IT single-handed. Immediate joiner.</p></div>
+<div class="ctl"><button class="main" data-do="storm">Send a storm</button><button data-do="faulty">Shake a container</button><button data-do="rolling">Rolling update</button><button data-do="bluegreen">Blue/green</button><button data-do="canary">Canary</button><button data-do="whale">Call the whale</button><button id="pause">Pause</button></div>
+<div class="status"><b id="count">216 of 216 containers running</b><p id="say" role="status">Move to steer. Click a container, the cat or the sea.</p></div>
+<canvas id="yard" tabindex="0" role="img" aria-label="A 3D container ship carrying 216 containers across an ocean, with Pradeep and a cat aboard. Pradeep dives in for lost containers and checks faulty ones. Arrow keys steer. The buttons above start each scene."></canvas>
+</header>
+<section class="nums" aria-label="Scale of the work"><div class="in">
+<div><span class="big" data-n="20" data-p="~">~20</span>production releases, July to December 2026</div>
+<div><span class="big" data-n="216" data-p="~">~216</span>containers on three servers</div>
+<div><span class="big" data-n="140" data-p="~">~140</span>company and client sites hosted</div>
+<div><span class="big" data-n="25" data-s="+">25+</span>sites released by git push</div>
+</div></section>
+<main>
+<section class="about" id="about"><div class="pic"><img src="pradeep.jpg" width="900" height="1352" alt="Pradeep G, arms folded, in a cream shirt and dark green tie"></div>
+<div class="say"><h2>Careful with production, quick with everything else</h2>
+<p>I run the production Kubernetes platform behind a clinical AI product used by hospitals, along with its databases, pipelines, monitoring and security.</p>
+<p>My changes ship with a backup, a check and a way back. I write down how things work, so the next person can run them without me.</p></div></section>
+<section class="band" id="work"><div class="in"><h2 class="mid">Selected work</h2>
+<article><div class="left"><div class="fig"><s>6.6 s</s> <small>to</small> 79 ms</div><p class="cap">Vector search time, from its worst to after the fix</p><div class="demo" id="race"><div class="lane"><span>Before</span><i><b></b></i><output>6.60 s</output></div><div class="lane now"><span>After</span><i><b></b></i><output>0.08 s</output></div><button id="racego">Race them in real time</button></div></div><div class="txt"><h3>Search back from seconds to milliseconds</h3>
+<p>Dashboards were timing out 600 to 970 times a day after a release. I traced it to one filter that forced a scan of the full collection for every note ingested.</p>
+<p>The fix was one file. A normal restart would have lost jobs already acknowledged, so I built a custom drain and lost none.</p></div></article><article><div class="left"><div class="fig">12 of 12</div><p class="cap">checks matched in a full restore from the production archive</p></div><div class="txt"><h3>Point-in-time recovery for a production database</h3>
+<p>The only off-disk copy of the main PostgreSQL database was an hourly dump. I rehearsed WAL-G on a copy, then turned on continuous archiving and nightly base backups in production.</p>
+<p>The switch-over took one restart of 4 min 11 s in an early-morning window, and requests during it failed. Hourly backup runs then fell from 16 min 39 s to 3 min 09 s.</p></div></article><article><div class="left"><div class="fig">1 to 3 s</div><p class="cap">of downtime per site while moving 17 live sites</p></div><div class="txt"><h3>Push-to-deploy for client websites</h3>
+<p>A push to a site's release branch builds an image, starts it and watches it for 30 seconds. If it restarts or stops answering, the previous version comes back automatically.</p>
+<p>Web teams can release without server access. Built with GitHub Actions, self-hosted runners, Bash and Docker Compose.</p></div></article><article><div class="left"><div class="fig"><s>6</s> <small>to</small> 3 nodes</div><p class="cap">in the production cluster, with zero downtime</p><div class="demo"><div class="nodes" id="nodes" aria-hidden="true"></div><label for="month" id="when">July</label><input type="range" id="month" min="0" max="6" step="1" value="6"><p class="hint">Drag through 2026 to see the cluster shrink, creep back and shrink again.</p></div></div><div class="txt"><h3>Half the cluster, same workload</h3>
+<p>CPU was booked at 79 to 90% per node while real use sat at 11 to 23%, so the autoscaler could never scale down. I corrected the requests and the autoscaling metrics.</p>
+<p>It crept back to five during later rollouts. I right-sized it again and moved non-core work off, which brought it back to three.</p></div></article><article><div class="left"><div class="fig"><s>3,840</s> <small>to</small> 347</div><p class="cap">high-severity findings; critical ones fell from 124 to 4</p></div><div class="txt"><h3>Hardening 40 website containers</h3>
+<p>I scanned the fleet with Trivy and rebuilt it worst first, without root or npm at runtime. What remained went to developers as tickets.</p>
+<p>The day before, I had checked 44 containers for a critical Next.js flaw and patched 25 sites in one day, each with a rollback tag.</p></div></article><article><div class="left"><div class="fig"><s>2 GB</s> <small>to</small> 550 MB</div><p class="cap">memory used by each backend pod</p></div><div class="txt"><h3>The memory leak that wasn't one</h3>
+<p>Backend pods kept growing until Kubernetes killed them. Their memory maps showed the allocator holding on to freed memory, not a leak in the code.</p>
+<p>I capped the allocator, trimmed memory when idle and removed unused libraries. No pod has been killed for memory since.</p></div></article></div></section>
+<section class="band go" id="deploys"><div class="in mid"><h2>Three ways I roll out a release</h2><div class="three">
+<div><h3>Rolling update</h3><p>Old servers leave only when their replacement passes its health check, so capacity holds up throughout.</p><button data-show="rolling">Show me on the ship</button></div>
+<div><h3>Blue/green</h3><p>The new version starts beside the live one and is tested there. Then all traffic moves at once, and back again if needed.</p><button data-show="bluegreen">Show me on the ship</button></div>
+<div><h3>Canary</h3><p>A small share of traffic tests the new version first. If it doesn't behave, few people ever saw it.</p><button data-show="canary">Show me on the ship</button></div>
+</div></div></section>
+<section class="band" id="moves"><div class="in side"><h2>Moved, and cheaper to run</h2><div>
+<div class="lb"><svg id="lb" viewBox="0 0 640 250" role="img" aria-label="Fourteen services, each behind its own load balancer, then all behind one shared ingress"></svg>
+<div class="bar"><button id="lbgo">Merge the load balancers</button><p id="lbsay" role="status">14 load balancers, one for each service</p></div></div>
+<dl class="moves">
+<div><dt>Managed Qdrant <span>to</span> self-hosted Qdrant</dt><dd>Replaced a plan that cost $35 a month with Qdrant on Kubernetes, with persistent storage, TLS, network rules and snapshot migration.</dd></div>
+<div><dt>Google Artifact Registry <span>to</span> Harbor</dt><dd>Self-hosted the image registry, then freed 186.9 GB from it with a safe clean-up.</dd></div>
+<div><dt>14 load balancers <span>to</span> one ingress</dt><dd>Put every service behind one NGINX ingress, saving about ₹22,500 ($237) a month.</dd></div>
+<div><dt>Cloud SQL <span>to</span> self-hosted PostgreSQL</dt><dd>Moved the database onto our own cluster and took on its backups and recovery. With 1 TB of stale storage cleared, that saved about ₹3,360 a month.</dd></div>
+<div><dt>MySQL <span>to</span> PostgreSQL</dt><dd>Migrated application data between database engines.</dd></div>
+<div><dt>Zoho and Google mail <span>to</span> Outlook</dt><dd>Moved company mailboxes to Microsoft 365.</dd></div>
+<div><dt>Keep everything <span>to</span> lifecycle rules</dt><dd>Wrote rules across storage buckets that expire or archive old files and cut storage cost.</dd></div>
+</dl></div></div></section>
+<section class="band blue" id="built"><div class="in side"><h2>Things I built</h2><div><div class="list">
+<div><h3>High-availability PostgreSQL, rehearsed</h3><p>Built a test cluster on Kubernetes with CloudNativePG. When the primary failed, a standby took over in 3 seconds. I also tested point-in-time restore and log archiving to Cloud Storage. This was a rehearsal, not the live database.</p></div>
+<div><h3>New customer domains without a restart</h3><p>Each new white-label address used to need a restart, and so downtime, before the app would accept it. I moved the list to a ConfigMap and had the app watch it with chokidar, so new addresses work as soon as they are added.</p></div>
+<div><h3>One e-signature app, many brands</h3><p>I modified a self-hosted OpenSign so a single container sends mail from the address that matches the site you signed in on. Each brand gets its own sender without its own copy of the app.</p></div>
+<div><h3>HR system with payroll</h3><p>Developed and deployed the company's own HRMS: attendance, leave, documents, payroll and role-based access, on React, Node and MySQL.</p></div>
+<div><h3>A map of every site, with a handbook</h3><p>A dashboard shows which site runs on which server. The handbook beside it covers going live, restarting and adding settings, so a new person can take over.</p></div>
+<div><h3>A way in when a server is full</h3><p>I reserved CPU and memory for a separate ops user. When a machine runs out of both, I can still log in and stop whatever is using them.</p></div>
+<div><h3>Secrets out of the code</h3><p>Replaced hard-coded service account keys with Kubernetes service accounts, and moved .env files into Kubernetes Secrets. Images are multi-stage builds.</p></div>
+</div>
+<div class="dom"><h3>Try it: rescue a full server</h3>
+<div class="meter"><span>CPU</span><i><b id="cpu"></b></i><output id="cpun">38%</output></div>
+<ul id="procs"></ul><button class="main" id="resc">Overload the server</button><p class="hint" id="rescsay" role="status">All quiet. This is a small simulation of the ops user I set up.</p></div></div></div></section>
+<section class="band" id="it"><div class="in side"><h2>And the IT desk too</h2><div class="desk"><p><b>Accounts and mail.</b> Administered Microsoft 365, Entra ID, Google Workspace and Zoho: mailboxes, licences, subscriptions, password resets and app passwords.</p>
+<p><b>Developer machines.</b> Used Ansible to set up office systems with Python, Poetry, Node, React, Redis, PostgreSQL, Qdrant and Puppeteer.</p>
+<p><b>New starters.</b> Created their server users, walked them through making an SSH key, and gave them access.</p>
+<p><b>Websites.</b> Developed many sites, hosted them, and supported them out of hours, including urgent Next.js security fixes.</p></div></div></section>
+<section class="band go" id="experience"><div class="in side"><h2>Experience and education</h2><dl>
+<div><dt>July 2025 to now</dt><dd><h3>Junior DevOps Engineer</h3>Mittai Health Care Private Limited, Chennai. Healthcare software and AI products. I handle its platform, DevOps and IT.</dd></div>
+<div><dt>April to June 2025</dt><dd><h3>DevOps Engineer Intern</h3>Same company, then called Medify Software. Hired from campus and made full-time within three months.</dd></div>
+<div><dt>2022 to 2025</dt><dd><h3>B.E. Computer Science Engineering</h3>Annamalai University, Chidambaram</dd></div>
+<div><dt>Certification</dt><dd><h3>Cloud Computing</h3>NPTEL, IIT Kharagpur</dd></div>
+</dl></div></section>
+<section class="band" id="tools"><div class="in side"><h2>Tools I work with</h2><dl>
+<div><dt>Google Cloud</dt><dd>GKE, Cloud Storage, Cloud SQL, IAM, Workload Identity, Secret Manager, Pub/Sub, API Gateway, Cloud Build, Artifact Registry</dd></div>
+<div><dt>AWS</dt><dd>EC2, S3, Lightsail, IAM, Route 53</dd></div>
+<div><dt>Infrastructure as code</dt><dd>Terraform, Ansible, Helm</dd></div>
+<div><dt>Kubernetes and containers</dt><dd>Deployments, StatefulSets, autoscaling, disruption budgets, RBAC, Helm, cert-manager, NGINX ingress, Docker, Compose, Portainer, Harbor</dd></div>
+<div><dt>Delivery</dt><dd>GitHub Actions with self-hosted runners, Jenkins, rolling, blue/green and canary releases, automatic rollback</dd></div>
+<div><dt>Data</dt><dd>PostgreSQL, WAL-G, CloudNativePG (rehearsal), Redis, MySQL and MariaDB, MongoDB, Qdrant</dd></div>
+<div><dt>Monitoring</dt><dd>Prometheus, Grafana, Loki, Alloy, Alertmanager, custom uptime, disk and backup watchers</dd></div>
+<div><dt>Security and network</dt><dd>Cloudflare DNS, WAF and Zero Trust Access, Trivy, SonarQube, Tailscale, SOC 2 readiness tooling</dd></div>
+<div><dt>Systems and scripting</dt><dd>Debian and Ubuntu, systemd, Bash, Python</dd></div>
+<div><dt>AI in operations</dt><dd>AI assistants daily for scripting and review, with human approval before production. I also wrote 11 runbooks that an AI agent or a new engineer can follow.</dd></div>
+<div><dt>Identity and mail</dt><dd>Microsoft 365, Entra ID, Google Workspace, Zoho</dd></div>
+</dl></div></section>
+<section class="band" id="code" style="padding-top:0"><div class="in side"><h2>Code you can read</h2><div class="repos">
+<a href="https://github.com/zuzu-18/fluid-devops-challenge"><h3>Blue/green on Kubernetes</h3><p>A three-tier app where GitHub Actions deploys to the idle side, tests it, then switches traffic. Includes a failure drill.</p></a>
+<a href="https://github.com/zuzu-18/HA-Postgres"><h3>High-availability PostgreSQL</h3><p>CloudNativePG manifests for three instances on GKE, set up for automatic failover, synchronous replication, connection pooling and point-in-time restore.</p></a>
+<a href="https://github.com/zuzu-18/Qdrant-selfhost"><h3>Self-hosted Qdrant</h3><p>Kubernetes manifests with TLS, health probes, network rules and scripts to migrate collections.</p></a>
+<a href="https://github.com/zuzu-18/cicd-demo"><h3>AWS pipeline with Terraform</h3><p>A Go service tested, built and deployed to ECS, with modules for the network, load balancer and database.</p></a>
+<a href="https://github.com/zuzu-18/site-monitor"><h3>Site monitor</h3><p>Checks websites for DNS, TLS, timeout and server errors, and posts to Discord when one goes down or recovers.</p></a>
+</div></div></section>
+</main>
+<footer class="band" id="contact"><div class="in"><h2>Immediate joiner</h2>
+<p>I'm looking for DevOps, site reliability or platform engineering work where I can keep owning production infrastructure.</p>
+<p>Based in Chennai and open to relocation. Client details on this page are anonymised.</p><ul id="links"></ul></div></footer>
+<script src="sea.js"></script>
+<script>
+{
+// ---- YOUR CONTACT DETAILS. Blank ones stay hidden. ----
+const contact={
+  email:"zuzupradeep@gmail.com",      // you@example.com (personal, not the company address)
+  linkedin:"https://linkedin.com/in/prdp18",   // https://www.linkedin.com/in/...
+  github:"https://github.com/zuzu-18", // https://github.com/...
+  resume:""                           // resume.pdf (put the file next to this page)
+};
+// -------------------------------------------------------
+const $=i=>document.getElementById(i),all=q=>document.querySelectorAll(q),still=matchMedia('(prefers-reduced-motion:reduce)');
+for(const [t,h] of [[contact.email,contact.email&&'mailto:'+contact.email],['LinkedIn',contact.linkedin],['GitHub',contact.github],['Resume',contact.resume]])
+ if(h){const l=document.createElement('li'),a=document.createElement('a');a.textContent=t;a.href=h;l.append(a);$('links').append(l)}
+
+// 3D ship: loaded after the text is on screen
+let yard=null,skyNow='#cbe4fb';const say=t=>$('say').textContent=t;
+const fail=()=>{$('yard').classList.add('off');all('.ctl,.three button').forEach(e=>e.hidden=true);all('.ctl').forEach(e=>e.style.display='none');say('216 containers across three servers.')};
+const boot=()=>{const s=document.createElement('script');s.src='three.min.js';s.onerror=fail;s.onload=()=>{try{yard=startSea({canvas:$('yard'),say,count:$('count'),still,onsky:c=>{if(c!==skyNow){skyNow=c;$('top').style.background=c;document.querySelector('nav').style.background=c}}});yard.onpause=p=>$('pause').textContent=p?'Play':'Pause';$('pause').hidden=still.matches}catch(e){console.error(e);fail()}};document.head.append(s)};
+requestAnimationFrame(()=>setTimeout(boot,0));
+all('[data-do]').forEach(b=>b.onclick=()=>yard&&yard[b.dataset.do]());
+all('[data-show]').forEach(b=>b.onclick=()=>{if(!yard)return;$('top').scrollIntoView();setTimeout(()=>yard[b.dataset.show](),still.matches?0:900)});
+$('pause').onclick=()=>yard&&yard.pause(!yard.paused);
+
+// numbers count up once
+if(!still.matches){const io=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;io.unobserve(e.target);const d=e.target.dataset,t0=performance.now();
+ const f=t=>{const p=Math.min(1,Math.max(0,(t-t0)/1100));e.target.textContent=(d.p||'')+Math.round(d.n*(1-Math.pow(1-p,3)))+(d.s||'');if(p<1)requestAnimationFrame(f)};requestAnimationFrame(f)}),{threshold:.6});all('.big').forEach(e=>io.observe(e))}
+
+// race: 6.6 s against 79 ms, in real time
+{const [a,b]=all('#race .lane'),run=(l,ms)=>new Promise(r=>{const bar=l.querySelector('b'),o=l.querySelector('output'),t0=performance.now();const f=t=>{const e=Math.max(0,Math.min(ms,t-t0));bar.style.transform=`scaleX(${e/6600})`;o.textContent=(e/1000).toFixed(2)+' s';e<ms?requestAnimationFrame(f):r()};requestAnimationFrame(f)});
+ $('racego').onclick=async()=>{const g=$('racego');g.disabled=true;g.textContent='Still searching the old way';await Promise.all([run(a,6600),run(b,79)]);g.disabled=false;g.textContent='Race them again'}}
+
+// cluster size over time
+{const N=[['July',6],['1 August',4],['19 August',3],['23 September',4],['11 November',5],['23 November',4],['14 December',3]];$('nodes').innerHTML='<i></i>'.repeat(6);
+ const f=()=>{const [d,n]=N[$('month').value];$('when').textContent=`${d}: ${n} nodes`;$('month').setAttribute('aria-valuetext',`${d}, ${n} nodes`);[...$('nodes').children].forEach((e,i)=>e.classList.toggle('on',i<n))};$('month').oninput=f;f()}
+
+// 14 load balancers merge into one ingress
+{const X=i=>32+i*44.3;let k=0,on=false,raf=0;const svg=$('lb');
+ const d=()=>{let s='';for(let i=0;i<14;i++){const x=X(i)+(320-X(i))*k;s+=`<path d="M320 26C320 70 ${x} 70 ${x} 118S${X(i)} 165 ${X(i)} 208" fill="none" stroke="#9fb0dc" stroke-width="2"/>`}
+  for(let i=0;i<14;i++)s+=`<circle cx="${X(i)+(320-X(i))*k}" cy="118" r="${11+k*9}" fill="#ff6a1a"/><rect x="${X(i)-14}" y="206" width="28" height="28" rx="5" fill="#2446e8"/>`;
+  svg.innerHTML=s+'<circle cx="320" cy="22" r="14" fill="#0d1a45"/>'};
+ $('lbgo').onclick=()=>{on=!on;$('lbgo').textContent=on?'Split them again':'Merge the load balancers';$('lbsay').textContent=on?'One ingress, about ₹22,500 a month saved':'14 load balancers, one for each service';
+  const a=k,b=+on,t0=performance.now();cancelAnimationFrame(raf);const f=t=>{const p=still.matches?1:Math.min(1,Math.max(0,(t-t0)/900)),e=p<.5?4*p*p*p:1-Math.pow(2-2*p,3)/2;k=a+(b-a)*e;d();if(p<1)raf=requestAnimationFrame(f)};raf=requestAnimationFrame(f)};d()}
+
+// rescue a full server
+{const base=[['Website',12],['Database',14],['Cache',4],['Code editor helper',3,1],['Forgotten test browser',3,1],['Dev server',2,1]];let P=[],mode='calm',t0=0,timer=0;
+ const list=$('procs'),msg=t=>$('rescsay').textContent=t,sum=()=>Math.min(100,Math.round(P.reduce((a,p)=>a+p.v,0)));
+ const reset=()=>{P=base.map(([n,v,h])=>({n,v,h,grow:0}))};
+ const build=()=>{list.replaceChildren(...P.map((p,i)=>{const l=document.createElement('li'),n=document.createElement('span'),v=document.createElement('span'),b=document.createElement('button');n.textContent=p.n;b.textContent='Stop';b.setAttribute('aria-label','Stop '+p.n);b.onclick=()=>stop(i);l.append(n,v,b);p.el=[l,v,b];return l}));
+  const o=document.createElement('li');o.className='ops';const a=document.createElement('span'),v=document.createElement('span');a.textContent='Reserved for the ops user';v.textContent='1 CPU';o.append(a,v);list.append(o)};
+ const paint=()=>{const c=sum();$('cpu').style.width=c+'%';$('cpun').textContent=c+'%';$('cpu').closest('.meter').classList.toggle('full',c>85);for(const p of P){const [l,v,b]=p.el;l.style.setProperty('--w',Math.min(100,p.v*1.6)+'%');v.textContent=Math.round(p.v)+'%';l.classList.toggle('off',p.v<.5);b.disabled=mode!=='in'||p.v<.5}};
+ const stop=i=>{const p=P[i];if(mode!=='in')return;if(!p.h){msg(`${p.n} is what customers use, so it stays. Look for something nobody asked for.`);return}
+  p.v=0;p.grow=0;paint();const left=P.filter(q=>q.h&&q.v>=.5).length;
+  if(!left){mode='calm';clearInterval(timer);paint();$('resc').hidden=false;$('resc').textContent='Overload it again';$('resc').focus({preventScroll:true});msg(`Rescued in ${((performance.now()-t0)/1000).toFixed(1)} s, with no reboot and customers still online.`)}else msg(`Stopped ${p.n.toLowerCase()}. ${left} still eating the server.`)};
+ $('resc').onclick=()=>{if(mode==='calm'){reset();build();mode='fill';t0=performance.now();$('resc').hidden=false;$('resc').textContent='Log in as ops';msg('Something is eating the server.');clearInterval(timer);
+   timer=setInterval(()=>{for(const p of P)if(p.h&&p.v>0&&sum()<100)p.v+=1.1+Math.random()*1.6;if(sum()>=100&&mode==='fill')msg('Full. Normal logins time out. The ops user has its own reserved CPU and memory.');paint()},220);paint()}
+  else if(mode==='fill'){mode='in';$('resc').hidden=true;msg('You are in. Stop whatever should not be running.');paint()}};
+ reset();build();paint()}
+}
+</script></body></html>
