@@ -2,7 +2,9 @@
 
 The personal site of Pradeep G, a DevOps engineer in Chennai.
 
-The opening scene is a 3D container ship built with Three.js. Visitors can send a storm, shake a container, or run a rolling, blue/green or canary release across all 216 containers.
+Live at https://portfolio-mauve-two-o77v1s9l4d.vercel.app
+
+216 cubes, one for each container I look after, float behind the pages. They move away from the cursor and change shape as you scroll. Halfway down the home page they build a ship, which can run a rolling, blue/green or canary release.
 
 ## Run it locally
 
@@ -18,13 +20,15 @@ Then open http://localhost:8000.
 
 | File | What it is |
 |---|---|
-| `index.html` | The page, its styles and the smaller demos |
-| `sea.js` | The 3D scene |
-| `sea.jpg` | Shown instead when a device cannot run WebGL |
+| `index.html`, `work.html`, `projects.html`, `about.html` | The pages |
+| `ship.html`, `sea.js` | The full 3D ship |
+| `app.css`, `app.js` | Shared styles, interactions and demos |
+| `scene.js` | The 216 cubes |
+| `sea.jpg` | Shown on the ship page when a device cannot run WebGL |
 | `pradeep.webp`, `pradeep.jpg` | The photo, with a JPEG for older browsers |
-| `social.jpg` | The preview image shown when the page is shared |
+| `social.jpg` | The preview image shown when a page is shared |
 | `three.min.js` | Three.js r149, MIT licence |
-| `archivo.woff2` | Archivo font, SIL Open Font License |
+| `sora.woff2`, `geist.woff2` | Sora and Geist fonts, SIL Open Font License |
 
 ## Deploy
 
