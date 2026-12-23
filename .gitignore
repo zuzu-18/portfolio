@@ -1,4 +1,4 @@
 .DS_Store
-# Only the public resume, which has no phone number or client names, may be published
+# Only the public resume may be published
 *.pdf
 !/Pradeep_G_Resume.pdf
