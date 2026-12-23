@@ -23,6 +23,7 @@ Then open http://localhost:8000.
 | `index.html`, `work.html`, `projects.html`, `about.html` | The pages |
 | `ship.html`, `sea.js` | The full 3D ship |
 | `app.css`, `app.js` | Shared styles, interactions and demos |
+| `hire.js` | The email panel behind the Hire me button |
 | `scene.js` | The 216 cubes |
 | `sea.jpg` | Shown on the ship page when a device cannot run WebGL |
 | `pradeep.webp`, `pradeep.jpg` | The photo, with a JPEG for older browsers |
