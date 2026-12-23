@@ -27,6 +27,7 @@ Then open http://localhost:8000.
 | `scene.js` | The 216 cubes |
 | `sea.jpg` | Shown on the ship page when a device cannot run WebGL |
 | `pradeep.webp`, `pradeep.jpg` | The photo, with a JPEG for older browsers |
+| `Pradeep_G_Resume.pdf` | The resume behind the Download resume buttons |
 | `social.jpg` | The preview image shown when a page is shared |
 | `three.min.js` | Three.js r149, MIT licence |
 | `sora.woff2`, `geist.woff2` | Sora and Geist fonts, SIL Open Font License |
