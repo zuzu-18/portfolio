@@ -4,7 +4,7 @@ The personal site of Pradeep G, a DevOps engineer in Chennai.
 
 Live at https://portfolio-mauve-two-o77v1s9l4d.vercel.app
 
-216 cubes, one for each container I look after, float behind the pages. They move away from the cursor and change shape as you scroll. Halfway down the home page they build a ship, which can run a rolling, blue/green or canary release.
+216 cubes, one for each container I looked after, float behind the pages. They move away from the cursor and change shape as you scroll. Halfway down the home page they build a ship, which can run a rolling, blue/green or canary release.
 
 ## Run it locally
 
