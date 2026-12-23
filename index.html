@@ -12,16 +12,16 @@
 <link rel="preload" href="archivo.woff2" as="font" type="font/woff2" crossorigin>
 <style>
 @font-face{font-family:Archivo;src:url(archivo.woff2) format("woff2");font-weight:100 900;font-stretch:62% 125%;font-display:swap}
-:root{color-scheme:light;--sky:#cbe4fb;--ink:#0d1a45;--soft:#4a5680;--blue:#2446e8;--hot:#ff6a1a;--line:#d5dcec;--mono:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
+:root{color-scheme:light;--edge:clamp(16px,1.8vw,40px);--sky:#cbe4fb;--ink:#0d1a45;--soft:#4a5680;--blue:#2446e8;--hot:#ff6a1a;--line:#d5dcec;--mono:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
 *{box-sizing:border-box;min-width:0}
 html{scroll-behavior:smooth;scroll-padding-top:64px}
 body{margin:0;background:#fff;color:var(--ink);font:400 17px/1.6 Archivo,system-ui,sans-serif;overflow-x:clip}
 h1,h2,h3,p,dl,dd,ul,ol,figure{margin:0}
 h1,h2{font-weight:700;font-stretch:75%;line-height:1.05;letter-spacing:-.01em}
-h1{font-size:clamp(39px,5vw,74px)}h2{font-size:clamp(34px,3.6vw,46px)}h3{font-size:21px;font-weight:650;line-height:1.3}
+h1{font-size:clamp(39px,5vw,74px)}h2{font-size:clamp(40px,5.4vw,96px)}h3{font-size:21px;font-weight:650;line-height:1.3}
 a{color:inherit;text-underline-offset:4px}p{max-width:66ch}h2+p,h3+p,p+p{margin-top:12px}
 :focus-visible{outline:3px solid var(--ink);outline-offset:3px}
-.in{max-width:1180px;margin:auto;padding-inline:max(4vw,16px)}
+.in{padding-inline:var(--edge)}
 .band{padding-block:clamp(44px,5.4vw,76px)}.soft{color:var(--soft)}
 nav{position:sticky;top:0;z-index:5;background:var(--sky)}nav .in{display:flex;gap:0 26px}
 nav a{display:inline-flex;align-items:center;min-height:48px;text-decoration:none;font-weight:500}nav a:hover{text-decoration:underline;text-underline-offset:6px;text-decoration-thickness:2px}nav .me{margin-right:auto;font-weight:700}
@@ -39,40 +39,43 @@ header .sub{margin-top:8px;font-size:19px;line-height:1.45;max-width:none}
 @keyframes lower{0%{transform:translateY(-1.5em);opacity:0}45%{opacity:1}100%{transform:none}}
 @keyframes sink{to{transform:translateY(.9em) rotate(5deg);opacity:0}}
 @keyframes hop{35%{transform:translateY(-.42em) rotate(-5deg)}70%{transform:translateY(.06em)}}
-h1{font-size:clamp(39px,4.9vw,70px)}#yard{display:block;width:100%;height:clamp(340px,calc(100vh - 306px),700px);-webkit-mask:linear-gradient(#0000,#000 12%);mask:linear-gradient(#0000,#000 12%);touch-action:pan-y;cursor:grab;user-select:none;-webkit-user-select:none}
+h1{font-size:clamp(39px,6.1vw,120px)}#yard{display:block;width:100%;height:clamp(340px,calc(100vh - 318px),700px);-webkit-mask:linear-gradient(#0000,#000 12%);mask:linear-gradient(#0000,#000 12%);touch-action:pan-y;cursor:grab;user-select:none;-webkit-user-select:none}
 #yard.off{background:url(sea.jpg) center/cover}
 .helm{background:var(--ink);color:#fff}.helm .in{padding-block:12px 16px}
 .status{display:flex;flex-wrap:wrap;gap:0 18px;align-items:baseline;margin-bottom:10px}.status b{font-variant-numeric:tabular-nums}.status p{margin:0;max-width:none;color:#cdd7f5}
 .ctl{display:flex;flex-wrap:wrap;gap:2px}.ctl button{background:#23326b;color:#fff;border-radius:0;padding-inline:15px}.ctl button:hover{background:#3a4c92}.ctl button.main{background:var(--hot);color:#2a0f00}.ctl button.main:hover{background:#ff8440}.helm :focus-visible,.top :focus-visible{outline-color:#fff}#more{display:none}
-.about{display:grid;grid-template-columns:minmax(0,9fr) minmax(0,10fr);gap:32px clamp(28px,4.6vw,64px)}.about picture{display:block;position:relative}.about img{display:block;width:100%;height:auto}@media(min-width:801px){.about picture{min-height:600px}.about img{position:absolute;inset:0;height:100%;object-fit:cover;object-position:50% 40%}}
-.about .lead{font-size:20px;line-height:1.55}
+.about{display:grid;grid-template-columns:minmax(0,43fr) minmax(0,57fr)}.about picture{display:block;position:relative}.about img{display:block;width:100%;height:auto}.bio{padding:clamp(36px,4.4vw,80px) var(--edge) clamp(36px,4vw,70px) clamp(16px,3.6vw,70px)}@media(min-width:801px){.bio{display:flex;flex-direction:column}.bio p{max-width:none}.bio .lead+p{font-size:clamp(17px,1.32vw,23px)}.bio .jobs{margin-top:auto;padding-top:34px}.about picture{min-height:min(56vw,860px)}.about img{position:absolute;inset:0;height:100%;object-fit:cover;object-position:50% 45%}}
+.about .lead{font-size:clamp(20px,1.95vw,38px);line-height:1.4;max-width:none}
 .jobs{margin-top:34px;display:grid;grid-template-columns:170px minmax(0,1fr);gap:0 24px}.jobs>*{padding:12px 0;border-top:1px solid var(--line)}.jobs dt{color:var(--soft)}.jobs b{font-weight:650}
-.case{margin-top:clamp(44px,5vw,68px)}.split{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px clamp(32px,6vw,84px);align-items:start}.split p{color:var(--soft)}
+.case{margin-top:clamp(44px,5vw,68px)}.split{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px clamp(28px,4vw,72px);align-items:start}.split p{color:var(--soft)}
 .lane{display:grid;grid-template-columns:62px minmax(0,1fr) 66px;gap:12px;align-items:center;margin-bottom:8px;font-variant-numeric:tabular-nums}
-.lane i{height:34px;background:#e9edf7}.lane b{display:block;height:100%;background:#7f8bb3;transform-origin:left}.lane.now b{background:var(--hot);transform:scaleX(.012)}.lane output{text-align:right;font-weight:600}
+.lane i{height:clamp(34px,5vw,84px);background:#e9edf7}.lane b{display:block;height:100%;background:#7f8bb3;transform-origin:left}.lane.now b{background:var(--hot);transform:scaleX(.012)}.lane output{text-align:right;font-weight:600}
 #race{margin-top:22px}#race button{margin-top:10px}
-#nodes{display:flex;gap:3px;height:204px;align-items:flex-end;margin-top:22px}#nodes div{display:flex;flex-direction:column-reverse;gap:3px;height:100%;cursor:pointer}#nodes i{height:26px;background:#b9c8ee;flex:none}#nodes .on i{background:var(--blue)}#nodes span{font-weight:600;font-variant-numeric:tabular-nums;line-height:1.3;color:var(--soft)}#nodes .on span{color:var(--ink)}
+#nodes{display:flex;gap:3px;height:258px;align-items:flex-end;margin-top:22px}#nodes div{display:flex;flex-direction:column-reverse;gap:3px;height:100%;cursor:pointer}#nodes i{height:35px;background:#b9c8ee;flex:none}#nodes .on i{background:var(--blue)}#nodes span{font-weight:600;font-variant-numeric:tabular-nums;line-height:1.3;color:var(--soft)}#nodes .on span{color:var(--ink)}
 input[type=range]{width:100%;height:44px;accent-color:var(--blue);display:block;margin:0;cursor:pointer}#when{display:block;min-height:3.2em}
-.steps{list-style:none;padding:0;margin-top:20px;border-top:2px solid var(--ink)}.steps li{display:grid;grid-template-columns:190px minmax(0,1fr);gap:4px 28px;padding:11px 0;border-bottom:1px solid var(--line)}.steps b{font:600 15px/1.7 var(--mono);font-variant-numeric:tabular-nums}
+.pitr{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,8fr);gap:16px clamp(28px,4vw,72px)}.steps{list-style:none;padding:0;margin:0;border-top:2px solid var(--ink)}.steps li{display:grid;grid-template-columns:190px minmax(0,1fr);gap:4px 28px;padding:11px 0;border-bottom:1px solid var(--line)}.steps b{font:600 15px/1.7 var(--mono);font-variant-numeric:tabular-nums}
 table{width:100%;border-collapse:collapse;margin-top:26px}th{text-align:left;font-weight:500;font-size:15px;color:var(--soft);padding:0 24px 8px 0;border-bottom:2px solid var(--ink)}td{vertical-align:top;padding:12px 24px 12px 0;border-bottom:1px solid var(--line)}th:last-child,td:last-child{padding-right:0}td:first-child{font-weight:650}td p{color:var(--soft);max-width:82ch}td.r{white-space:nowrap;font-variant-numeric:tabular-nums}
 .go{background:var(--sky)}.ways{margin-top:26px;border-top:2px solid var(--ink)}.ways>div{display:grid;grid-template-columns:150px 216px minmax(0,1fr) auto;gap:10px 32px;align-items:center;padding:18px 0;border-bottom:1px solid #9fc3e6}.ways button{background:var(--ink);color:#fff}.ways button:hover{background:var(--blue)}
 .str{display:block;width:212px;height:14px;background:linear-gradient(90deg,var(--blue) var(--n),#7f8bb3 var(--n));-webkit-mask:repeating-linear-gradient(90deg,#000 0 14px,#0000 14px 18px);mask:repeating-linear-gradient(90deg,#000 0 14px,#0000 14px 18px)}.str+.str{margin-top:5px}
-.lb{max-width:720px;margin-top:26px}.lb svg{display:block;width:100%;height:auto}.lb .bar{display:flex;flex-wrap:wrap;gap:10px 20px;align-items:center;margin-top:12px}
-.runin{columns:2;column-gap:clamp(32px,6vw,84px);margin-top:22px}.runin p{break-inside:avoid;margin:0 0 20px;color:var(--soft)}.runin b{color:var(--ink);font-weight:650}
-.top{background:#0b1230;color:#e3e9fb;margin-top:36px;padding:clamp(18px,3vw,34px);display:grid;grid-template-columns:minmax(0,4fr) minmax(0,7fr);gap:22px clamp(24px,5vw,64px)}.top p{color:#b9c4e8}
+.pair{display:grid;gap:28px clamp(28px,4vw,72px)}.lb{margin-top:26px}@media(min-width:1000px){.pair{grid-template-columns:minmax(0,7fr) minmax(0,5fr)}.pair .lb{position:sticky;top:76px;align-self:start}}.lb svg{display:block;width:100%;height:auto}.lb .bar{display:flex;flex-wrap:wrap;gap:10px 20px;align-items:center;margin-top:12px}
+.runin{columns:3 330px;column-gap:clamp(28px,4vw,72px);margin-top:22px}.runin p{break-inside:avoid;margin:0 0 20px;color:var(--soft)}.runin b{color:var(--ink);font-weight:650}
+.top{background:#0b1230;color:#e3e9fb;padding:clamp(36px,4.6vw,80px) var(--edge);display:grid;grid-template-columns:minmax(0,4fr) minmax(0,8fr);gap:22px clamp(28px,4vw,72px)}.top h2{margin-bottom:14px}.it .runin{columns:2 330px}@media(min-width:1000px){.it{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,8fr);gap:0 clamp(28px,4vw,72px)}.it .runin{margin-top:6px}}.top p{color:#b9c4e8}
 .meter,#procs{font:15px/1.5 var(--mono);font-variant-numeric:tabular-nums}.meter{display:grid;grid-template-columns:40px minmax(0,1fr) 48px;gap:12px;align-items:center;margin-bottom:12px}.meter output{text-align:right}
 .meter i{height:18px;background:#1d2857}.meter b{display:block;height:100%;width:38%;background:#8fb0ff;transition:width .12s linear}.meter.full b{background:var(--hot)}
 #procs{list-style:none;padding:0;margin:0 0 16px}#procs li{display:grid;grid-template-columns:minmax(0,1fr) 48px 76px;gap:12px;align-items:center;min-height:46px;padding-left:10px;border-top:1px solid #1d2857;background:linear-gradient(90deg,#1f3390 var(--w),#0000 var(--w))}#procs li.ops{background:none;color:#8fb0ff}#procs li.off{opacity:.5}
 #procs button{min-height:44px;padding:6px 10px;background:none;color:#fff;font:600 15px var(--mono);text-decoration:underline;text-underline-offset:4px}#procs button:hover{background:#fff;color:var(--ink)}#procs button:disabled{opacity:.35;pointer-events:none}
-.tools{margin-top:22px;display:grid;grid-template-columns:210px minmax(0,1fr);gap:0 24px}.tools>*{padding:12px 0;border-top:1px solid var(--line)}.tools dt{font-weight:650}.tools dd{color:var(--soft)}
+.cols{display:grid;gap:56px clamp(28px,4vw,72px)}.tools{margin-top:22px}.tools dt{font-weight:650;margin-top:18px}.tools dd{color:var(--soft)}@media(min-width:1000px){.cols{grid-template-columns:minmax(0,8fr) minmax(0,4fr)}}
 .runin a,.band p a{padding:4px 0}.repos a{display:inline-block;padding:3px 0;color:var(--blue);font-weight:650}.repos a:hover{color:#b23c00}
-footer{background:var(--sky)}#links{display:flex;flex-wrap:wrap;gap:4px 30px;list-style:none;margin-top:16px;padding:0}#links a{display:inline-flex;align-items:center;min-height:44px;font-weight:650;font-size:19px}
+footer{color:#1c0a00;background:var(--hot) repeating-linear-gradient(90deg,#0000 0 34px,#0000000d 34px 40px,#00000017 40px 58px,#ffffff1f 58px 62px);border-top:10px solid #c94a08;padding-block:clamp(40px,5vw,90px) 26px}
+.ask{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:14px clamp(28px,4vw,72px);font-size:clamp(19px,1.75vw,30px);line-height:1.4;font-weight:550}.ask p{margin:0;max-width:none}
+.mail{display:block;margin:clamp(26px,4vw,70px) 0 clamp(20px,2.6vw,44px);font-size:10.2vw;font-weight:750;font-stretch:75%;line-height:1;letter-spacing:-.02em;white-space:nowrap;text-decoration:none}.mail:hover{text-decoration:underline;text-decoration-thickness:.05em;text-underline-offset:.1em}@media(min-width:801px){.mail wbr{display:none}}@media(min-width:801px) and (max-width:1000px){.ways>div{grid-template-columns:150px minmax(0,1fr) auto}.ways p{grid-column:1/-1;grid-row:2}}
+#links{display:flex;flex-wrap:wrap;gap:4px 34px;list-style:none;padding:0}#links a{display:inline-flex;align-items:center;min-height:44px;font-weight:650;font-size:19px}#links .note{margin-left:auto;align-self:center}
 @media(max-width:800px){nav .in{gap:0 16px;font-size:16px}nav .wide{display:none}header .sub{font-size:17px}#yard{height:clamp(250px,calc(100vh - 440px),560px)}
-.status{display:block;min-height:5.4em}#more{display:block}.ctl{display:grid;grid-template-columns:1fr 1fr}.ctl:not(.open) .x{display:none}.about,.split,.top{grid-template-columns:minmax(0,1fr)}.runin{columns:1}
-.ways>div{grid-template-columns:minmax(0,1fr)}.ways button{justify-self:start}.jobs,.tools,.steps li{grid-template-columns:minmax(0,1fr)}.jobs dd,.tools dd{border-top:0;padding-top:0}.jobs dt,.tools dt{padding-bottom:0}
+.status{display:block;min-height:5.4em}#more{display:block}.ctl{display:grid;grid-template-columns:1fr 1fr}.ctl:not(.open) .x{display:none}.about,.split,.top,.pitr,.ask{grid-template-columns:minmax(0,1fr)}.bio{padding-inline:var(--edge)}.runin,.it .runin{columns:1}.mail{white-space:normal;font-size:19vw;line-height:.95}#links .note{margin:0;width:100%}
+.ways>div{grid-template-columns:minmax(0,1fr)}.ways button{justify-self:start}.jobs,.steps li{grid-template-columns:minmax(0,1fr)}.jobs dd{border-top:0;padding-top:0}.jobs dt{padding-bottom:0}
 table,tbody,tr,td{display:block}thead{position:absolute;clip-path:inset(50%);width:1px;height:1px;overflow:hidden}tr{border-bottom:1px solid var(--line);padding:11px 0}tbody{border-top:2px solid var(--ink)}td{border:0;padding:0}td.r{white-space:normal;font-weight:600}td+td{margin-top:4px}.ft td:nth-child(2)::before{content:"to "}}@media(min-width:801px){.ft td:nth-child(-n+2){white-space:nowrap}}
 @media(min-width:520px) and (max-width:800px){.ctl{grid-template-columns:repeat(4,1fr)}}
-@media(max-width:380px){nav .me{display:none}nav .in{justify-content:space-between}}
+@media(min-width:1700px){body{font-size:20px}}@media(max-width:380px){nav .me{display:none}nav .in{justify-content:space-between}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important;animation:none!important}}
 </style></head><body>
 <nav aria-label="Main"><div class="in"><a class="me" href="#top">Pradeep G</a><a href="#about">About</a><a href="#work">Work</a><a class="wide" href="#deploys">Releases</a><a class="wide" href="#built">Built</a><a href="#code">Code</a><a href="#contact">Contact</a></div></nav>
@@ -84,15 +87,15 @@ table,tbody,tr,td{display:block}thead{position:absolute;clip-path:inset(50%);wid
 <div class="ctl" id="ctl"><button class="main" data-do="storm">Send a storm</button><button data-do="rolling">Rolling update</button><button data-do="whale">Call the whale</button><button id="more" aria-expanded="false" aria-controls="ctl">More</button><button class="x" data-do="bluegreen">Blue/green</button><button class="x" data-do="canary">Canary</button><button class="x" data-do="faulty">Shake a container</button><button class="x" id="pause">Pause</button></div></div></div>
 </header>
 <main>
-<section class="band" id="about"><div class="in about"><picture><source srcset="pradeep.webp" type="image/webp"><img src="pradeep.jpg" width="900" height="1352" loading="lazy" decoding="async" alt="Pradeep G in a black shirt, standing in front of a clock tower and palm trees"></picture>
-<div><h2>About</h2>
+<section id="about"><div class="about"><picture><source srcset="pradeep.webp" type="image/webp"><img src="pradeep.jpg" width="900" height="1352" loading="lazy" decoding="async" alt="Pradeep G in a black shirt, standing in front of a clock tower and palm trees"></picture>
+<div class="bio"><h2>About</h2>
 <p class="lead">I run the production Kubernetes platform behind a clinical AI product used by hospitals: its databases, pipelines, monitoring and security.</p>
 <p>I also look after about 216 containers on three servers and about 140 company and client sites, more than 25 of them released by git push. From July to December 2026 there were about 20 production releases. My changes ship with a backup, a check and a way back.</p>
 <dl class="jobs" id="experience">
 <dt>July 2025 to now</dt><dd><b>Junior DevOps Engineer</b>, Mittai Health Care Private Limited, Chennai</dd>
 <dt>April to June 2025</dt><dd><b>DevOps Engineer Intern</b> at the same company, then called Medify Software. Full-time within three months.</dd>
 <dt>2022 to 2025</dt><dd><b>B.E. Computer Science Engineering</b>, Annamalai University, Chidambaram</dd></dl></div></div></section>
-<section class="band" id="work" style="padding-top:0"><div class="in"><h2>Work</h2>
+<section class="band" id="work"><div class="in"><h2>Work</h2>
 <article class="case" style="margin-top:26px"><h3>Vector search from 6.6 seconds to 79 milliseconds</h3>
 <div id="race"><div class="lane"><span>Before</span><i><b></b></i><output>6.60 s</output></div><div class="lane now"><span>After</span><i><b></b></i><output>0.08 s</output></div><button id="racego">Race them in real time</button></div>
 <div class="split" style="margin-top:20px"><p>Dashboards were timing out 600 to 970 times a day after a release. I traced it to one filter that forced a scan of the full collection for every note ingested. 6.6 seconds was the worst case.</p>
@@ -102,16 +105,16 @@ table,tbody,tr,td{display:block}thead{position:absolute;clip-path:inset(50%);wid
 <div><p id="when" role="status" style="color:var(--ink);font-weight:600">14 December: 3 nodes</p>
 <p>CPU was booked at 79 to 90% per node while real use sat at 11 to 23%, so the autoscaler could never scale down. I corrected the requests and the autoscaling metrics.</p>
 <p>It crept back to five during later rollouts. I right-sized it again and moved non-core work to other servers, which brought it back to three.</p></div></div></article>
-<article class="case"><h3>Point-in-time recovery for the production database</h3>
+<article class="case pitr"><div><h3>Point-in-time recovery for the production database</h3>
 <p class="soft" style="margin-top:8px">The only off-disk copy of the main PostgreSQL database was an hourly dump. I set up WAL-G to archive every change as it happens, with a full base backup each night.</p>
-<ol class="steps">
+</div><ol class="steps">
 <li><b>Before</b><span>The whole change was rehearsed on a copy of the database.</span></li>
 <li><b>15 Dec, 05:22 IST</b><span>The switch-over started in production.</span></li>
 <li><b>15 Dec, 05:57 IST</b><span>Switch-over finished, with changes uploaded at least every 5 minutes.</span></li>
 <li><b>First base backup</b><span>13.31 GiB of data, stored as 1.10 GiB.</span></li>
 <li><b>Restore test</b><span>From the production archive: 324 s to fetch, 109 s to replay. 12 of 12 checks matched.</span></li>
 <li><b>Hourly backups after</b><span>Each run fell from 16 min 39 s to 3 min 09 s.</span></li></ol></article>
-<div class="case"><h3>Other work</h3><table style="margin-top:14px"><thead><tr><th scope="col">Work</th><th scope="col">Result</th><th scope="col">How</th></tr></thead><tbody>
+<div class="case"><h3>Other work</h3><table class="other" style="margin-top:14px"><thead><tr><th scope="col">Work</th><th scope="col">Result</th><th scope="col">How</th></tr></thead><tbody>
 <tr><td>Push-to-deploy for client websites</td><td class="r">17 live sites moved,<br>1 to 3 s down each</td><td><p>A push to a site's release branch builds an image, starts it and watches it for 30 seconds. If it restarts or stops answering, the previous version comes back automatically. Web teams can release without server access. Built with GitHub Actions, self-hosted runners, Bash and Docker Compose.</p></td></tr>
 <tr><td>Hardening 40 website containers</td><td class="r">Critical findings 124 to 4,<br>high 3,840 to 347</td><td><p>I scanned them with Trivy and rebuilt them worst first, without root or npm at runtime. What remained went to developers as tickets. The day before, I had checked 44 containers for a critical Next.js flaw and patched 25 sites in one day, each with a rollback tag.</p></td></tr>
 <tr><td>The memory leak that wasn't one</td><td class="r">2 GB to 550 MB<br>per backend pod</td><td><p>Backend pods kept growing until Kubernetes killed them. Their memory maps showed the allocator holding on to freed memory, not a leak in the code. I capped the allocator, trimmed memory when idle and removed unused libraries. No pod has been killed for memory since.</p></td></tr>
@@ -122,7 +125,7 @@ table,tbody,tr,td{display:block}thead{position:absolute;clip-path:inset(50%);wid
 <div><h3>Canary</h3><span role="img" aria-label="One of twelve servers is new"><span class="str" style="--n:16px"></span></span><p>A small share of traffic tests the new version first. If it doesn't behave, few people ever saw it.</p><button data-show="canary" aria-label="Show a canary release on the ship">Show on the ship</button></div>
 </div></div></section>
 <section class="band" id="moves"><div class="in"><h2>Migrations and savings</h2>
-<table class="ft"><thead><tr><th scope="col">From</th><th scope="col">To</th><th scope="col">Notes</th></tr></thead><tbody>
+<div class="pair"><table class="ft"><thead><tr><th scope="col">From</th><th scope="col">To</th><th scope="col">Notes</th></tr></thead><tbody>
 <tr><td>Managed Qdrant</td><td>Self-hosted Qdrant</td><td><p>Replaced a plan that cost $35 a month with Qdrant on Kubernetes, with persistent storage, TLS, network rules and snapshot migration.</p></td></tr>
 <tr><td>Google Artifact Registry</td><td>Harbor</td><td><p>Self-hosted the image registry, then freed 186.9 GB from it with a safe clean-up.</p></td></tr>
 <tr><td>Cloud SQL</td><td>Self-hosted PostgreSQL</td><td><p>Moved the database onto our own cluster and took on its backups and recovery. With 1 TB of stale storage cleared, that saved about ₹3,360 a month.</p></td></tr>
@@ -131,8 +134,8 @@ table,tbody,tr,td{display:block}thead{position:absolute;clip-path:inset(50%);wid
 <tr><td>Files kept forever</td><td>Lifecycle rules</td><td><p>Wrote rules across storage buckets that expire or archive old files and cut storage cost.</p></td></tr>
 <tr><td>14 load balancers</td><td>One ingress</td><td><p>Put every service behind one NGINX ingress, saving about ₹22,500 ($237) a month.</p></td></tr></tbody></table>
 <div class="lb"><svg id="lb" viewBox="0 0 640 250" role="img" aria-label="Fourteen services, each behind its own load balancer, then all behind one shared ingress"></svg>
-<div class="bar"><button id="lbgo">Merge the load balancers</button><p id="lbsay" role="status">14 load balancers, one for each service</p></div></div></div></section>
-<section class="band" id="built" style="padding-top:0"><div class="in"><h2>Things I built</h2><div class="runin">
+<div class="bar"><button id="lbgo">Merge the load balancers</button><p id="lbsay" role="status">14 load balancers, one for each service</p></div></div></div></div></section>
+<section class="band" id="built"><div class="in"><h2>Things I built</h2><div class="runin">
 <p><b>High-availability PostgreSQL, as a rehearsal at work.</b> A test cluster on Kubernetes with CloudNativePG. When the primary failed, a standby took over in 3 seconds. I also tested point-in-time restore and log archiving to Cloud Storage. It never became the live database. The <a href="https://github.com/zuzu-18/HA-Postgres">public version</a> is a separate setup with its own test and its own number.</p>
 <p><b>New customer domains without a restart.</b> Each new white-label address used to need a restart, and so downtime, before the app would accept it. I moved the list to a ConfigMap and had the app watch it with chokidar, so new addresses work as soon as they are added.</p>
 <p><b>One e-signature app, many brands.</b> I modified a self-hosted OpenSign so a single container sends mail from the address that matches the site you signed in on. Each brand gets its own sender without its own copy of the app.</p>
@@ -141,14 +144,15 @@ table,tbody,tr,td{display:block}thead{position:absolute;clip-path:inset(50%);wid
 <p><b>Secrets out of the code.</b> Replaced hard-coded service account keys with Kubernetes service accounts, and moved .env files into Kubernetes Secrets. Images are multi-stage builds.</p>
 <p><b>A way in when a server is full.</b> I reserved CPU and memory for a separate ops user. When a machine runs out of both, I can still log in and stop whatever is using them. You can try it below.</p>
 </div>
-<div class="top"><div><h3>Rescue a full server</h3><p>A small simulation of that ops user. Fill the server up, log in through the reserved lane, and stop only what nobody asked for.</p><p id="rescsay" role="status" style="color:#fff">All quiet.</p></div>
-<div><div class="meter"><span>CPU</span><i><b id="cpu"></b></i><output id="cpun">38%</output></div><ul id="procs"></ul><button class="main" id="resc">Overload the server</button></div></div>
-<h2 style="margin-top:clamp(52px,6vw,84px)" id="it">IT support</h2><div class="runin">
+</div></section>
+<section class="top" id="rescue"><div><h2>Rescue a full server</h2><p>A small simulation of that ops user. Fill the server up, log in through the reserved lane, and stop only what nobody asked for.</p><p id="rescsay" role="status" style="color:#fff">All quiet.</p></div>
+<div><div class="meter"><span>CPU</span><i><b id="cpu"></b></i><output id="cpun">38%</output></div><ul id="procs"></ul><button class="main" id="resc">Overload the server</button></div></section>
+<section class="band"><div class="in it"><h2 id="it">IT support</h2><div class="runin">
 <p><b>Accounts and mail.</b> Administered Microsoft 365, Entra ID, Google Workspace and Zoho: mailboxes, licences, subscriptions, password resets and app passwords.</p>
 <p><b>Developer machines.</b> Used Ansible to set up office systems with Python, Poetry, Node, React, Redis, PostgreSQL, Qdrant and Puppeteer.</p>
 <p><b>New starters.</b> Created their server users, walked them through making an SSH key, and gave them access.</p>
 <p><b>Websites.</b> Developed many sites, hosted them, and supported them out of hours, including urgent Next.js security fixes.</p></div></div></section>
-<section class="band" id="code" style="padding-top:0"><div class="in"><h2>Code you can read</h2><p>My public repositories. For the eight with automated tests, the <a href="https://status-page-fawn-gamma.vercel.app">status log</a> shows when each last ran and how it ended.</p>
+<section class="band" id="code" style="padding-top:0"><div class="in cols"><div><h2>Code you can read</h2><p>My public repositories. For the eight with automated tests, the <a href="https://status-page-fawn-gamma.vercel.app">status log</a> shows when each last ran and how it ended.</p>
 <table class="repos"><thead><tr><th scope="col">Project</th><th scope="col">What it does, and what the test showed</th></tr></thead><tbody>
 <tr><td><a href="https://github.com/zuzu-18/HA-Postgres">High-availability PostgreSQL</a></td><td><p>GitHub Actions kills the primary database on a real cluster. In the first test the longest gap between writes was 5.1 seconds and no confirmed write was lost.</p></td></tr>
 <tr><td><a href="https://github.com/zuzu-18/k8s-autoscaling-app">Autoscaling with safe releases</a></td><td><p>Under load it grew from 2 to 8 pods with no failed requests. A bad release was stopped automatically in 51 seconds.</p></td></tr>
@@ -159,10 +163,10 @@ table,tbody,tr,td{display:block}thead{position:absolute;clip-path:inset(50%);wid
 <tr><td><a href="https://github.com/zuzu-18/serverless-resume">Serverless resume</a></td><td><p>Firebase Hosting, a Cloud Run function and Firestore, built with Terraform. The visitor counter is tested with 60 visits at once. Not deployed yet.</p></td></tr>
 <tr><td><a href="https://github.com/zuzu-18/docs-chatbot">Chatbot over my notes</a></td><td><p>Finds the right notes with PostgreSQL vector search and is built to answer from them with Gemini. Terraform for Cloud Run and Cloud SQL. Not deployed yet.</p></td></tr>
 <tr><td><a href="https://github.com/zuzu-18/Qdrant-selfhost">Self-hosted Qdrant</a></td><td><p>Kubernetes manifests with TLS, health probes, network rules and scripts to migrate collections.</p></td></tr>
-<tr><td><a href="https://github.com/zuzu-18/status-page">Status log</a></td><td><p>A scheduled Python script that checks my sites and the last test of each project. No server and no database.</p></td></tr>
+<tr><td><a href="https://github.com/zuzu-18/status-page">Status log</a></td><td><p>A Python script that checks my sites and the last test of each project when the page is opened. No database.</p></td></tr>
 <tr><td><a href="https://github.com/zuzu-18/site-monitor">Site monitor</a></td><td><p>Checks websites for DNS, TLS, timeout and server errors, and posts to Discord when one goes down or recovers.</p></td></tr>
-</tbody></table>
-<h2 style="margin-top:clamp(52px,6vw,84px)" id="tools">Tools</h2><dl class="tools">
+</tbody></table></div>
+<div><h2 id="tools">Tools</h2><dl class="tools">
 <dt>Cloud</dt><dd>Google Cloud: GKE, Cloud Storage, Cloud SQL, IAM, Workload Identity, Secret Manager, Pub/Sub, API Gateway, Cloud Build, Artifact Registry. AWS: EC2, S3, Lightsail, IAM, Route 53.</dd>
 <dt>Kubernetes and containers</dt><dd>Deployments, StatefulSets, autoscaling, disruption budgets, RBAC, Helm, cert-manager, NGINX ingress, Docker, Compose, Portainer, Harbor</dd>
 <dt>Delivery and automation</dt><dd>GitHub Actions with self-hosted runners, Jenkins, Terraform, Ansible, Bash, Python, automatic rollback</dd>
@@ -170,12 +174,12 @@ table,tbody,tr,td{display:block}thead{position:absolute;clip-path:inset(50%);wid
 <dt>Monitoring</dt><dd>Prometheus, Grafana, Loki, Alloy, Alertmanager, custom uptime, disk and backup watchers</dd>
 <dt>Security and systems</dt><dd>Cloudflare DNS, WAF and Zero Trust Access, Trivy, SonarQube, Tailscale, SOC 2 readiness tooling, Debian and Ubuntu, systemd</dd>
 <dt>AI in operations</dt><dd>AI assistants daily for scripting and review, with human approval before production. I also wrote 11 runbooks that an AI agent or a new engineer can follow.</dd>
-</dl></div></section>
+</dl></div></div></section>
 </main>
-<footer class="band" id="contact"><div class="in"><h2>Contact</h2>
-<p>I'm looking for DevOps, site reliability or platform engineering work where I can keep owning production infrastructure. I can join immediately. I'm based in Chennai and open to relocation.</p>
-<ul id="links"><li><a href="mailto:zuzupradeep@gmail.com">zuzupradeep@gmail.com</a></li><li><a href="https://linkedin.com/in/prdp18">LinkedIn</a></li><li><a href="https://github.com/zuzu-18">GitHub</a></li><li><a href="https://status-page-fawn-gamma.vercel.app">Status log</a></li></ul>
-<p class="soft">Client details on this page are anonymised.</p></div></footer>
+<footer id="contact"><div class="in"><h2 class="vh">Contact</h2>
+<div class="ask"><p>I'm looking for DevOps, site reliability or platform engineering work where I can keep owning production infrastructure.</p><p>I can join immediately. I'm in Chennai and happy to move.</p></div>
+<a class="mail" href="mailto:zuzupradeep@gmail.com">zuzupradeep<wbr>@gmail.com</a>
+<ul id="links"><li><a href="https://linkedin.com/in/prdp18">LinkedIn</a></li><li><a href="https://github.com/zuzu-18">GitHub</a></li><li><a href="https://status-page-fawn-gamma.vercel.app">Status log</a></li><li class="note">Client details on this page are anonymised.</li></ul></div></footer>
 <script src="sea.js"></script>
 <script>
 {
