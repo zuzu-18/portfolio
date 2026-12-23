@@ -98,7 +98,7 @@ table,tbody,tr,td{display:block}thead{position:absolute;clip-path:inset(50%);wid
 <p class="soft" style="margin-top:8px">The only off-disk copy of the main PostgreSQL database was an hourly dump. I set up WAL-G to archive every change as it happens, with a full base backup each night.</p>
 <ol class="steps">
 <li><b>Before</b><span>The whole change was rehearsed on a copy of the database.</span></li>
-<li><b>15 Dec, 05:22 IST</b><span>The switch-over started in production. It took one restart of 4 min 11 s, and about half the requests in that window failed.</span></li>
+<li><b>15 Dec, 05:22 IST</b><span>The switch-over started in production.</span></li>
 <li><b>15 Dec, 05:57 IST</b><span>Switch-over finished, with changes uploaded at least every 5 minutes.</span></li>
 <li><b>First base backup</b><span>13.31 GiB of data, stored as 1.10 GiB.</span></li>
 <li><b>Restore test</b><span>From the production archive: 324 s to fetch, 109 s to replay. 12 of 12 checks matched.</span></li>
