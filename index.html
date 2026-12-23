@@ -27,14 +27,24 @@ nav{position:sticky;top:0;z-index:5;background:var(--sky)}nav .in{display:flex;g
 nav a{display:inline-flex;align-items:center;min-height:48px;text-decoration:none;font-weight:500}nav a:hover{text-decoration:underline;text-underline-offset:6px;text-decoration-thickness:2px}nav .me{margin-right:auto;font-weight:700}
 button{font:600 16px/1.2 Archivo,system-ui,sans-serif;min-height:46px;padding:10px 18px;border:0;border-radius:3px;background:var(--sky);color:var(--ink);cursor:pointer}
 button:hover{background:#aed4f7}button.main{background:var(--hot);color:#2a0f00}button.main:hover{background:#ff8440}button:disabled{opacity:.6;cursor:default}
-header{background:var(--sky);padding-top:clamp(12px,2.4vw,30px)}
+header{overflow:hidden;background:var(--sky);padding-top:clamp(12px,2.4vw,30px)}
 header .sub{margin-top:8px;font-size:19px;line-height:1.45;max-width:none}
-#yard{display:block;width:100%;height:clamp(340px,calc(100vh - 306px),700px);-webkit-mask:linear-gradient(#0000,#000 12%);mask:linear-gradient(#0000,#000 12%);touch-action:pan-y;cursor:grab;user-select:none;-webkit-user-select:none}
+.vh{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+#head{display:grid}#head>span{grid-area:1/1}#head .ghost{visibility:hidden}
+#head i{display:inline-block;font-style:normal;animation:bob 3.4s ease-in-out infinite;animation-delay:calc(var(--n)*-.45s)}#head b{display:inline-block;font-weight:inherit;animation:lower .62s cubic-bezier(.3,1.5,.55,1) both;animation-delay:calc(var(--n)*75ms)}
+#head .out b{animation:sink .34s ease-in both;animation-delay:calc(var(--n)*28ms)}#head i.hop b{animation:hop .55s ease-out}
+#head.rough i{animation-name:toss;animation-duration:1.15s}#head.held i,#head.held b{animation-play-state:paused}
+@keyframes bob{0%,100%{transform:translateY(-2px) rotate(-.5deg)}50%{transform:translateY(3px) rotate(.5deg)}}
+@keyframes toss{0%,100%{transform:translateY(-7px) rotate(-4deg)}50%{transform:translateY(8px) rotate(4deg)}}
+@keyframes lower{0%{transform:translateY(-1.5em);opacity:0}45%{opacity:1}100%{transform:none}}
+@keyframes sink{to{transform:translateY(.9em) rotate(5deg);opacity:0}}
+@keyframes hop{35%{transform:translateY(-.42em) rotate(-5deg)}70%{transform:translateY(.06em)}}
+h1{font-size:clamp(39px,4.9vw,70px)}#yard{display:block;width:100%;height:clamp(340px,calc(100vh - 306px),700px);-webkit-mask:linear-gradient(#0000,#000 12%);mask:linear-gradient(#0000,#000 12%);touch-action:pan-y;cursor:grab;user-select:none;-webkit-user-select:none}
 #yard.off{background:url(sea.jpg) center/cover}
 .helm{background:var(--ink);color:#fff}.helm .in{padding-block:12px 16px}
 .status{display:flex;flex-wrap:wrap;gap:0 18px;align-items:baseline;margin-bottom:10px}.status b{font-variant-numeric:tabular-nums}.status p{margin:0;max-width:none;color:#cdd7f5}
 .ctl{display:flex;flex-wrap:wrap;gap:2px}.ctl button{background:#23326b;color:#fff;border-radius:0;padding-inline:15px}.ctl button:hover{background:#3a4c92}.ctl button.main{background:var(--hot);color:#2a0f00}.ctl button.main:hover{background:#ff8440}.helm :focus-visible,.top :focus-visible{outline-color:#fff}#more{display:none}
-.about{display:grid;grid-template-columns:minmax(0,340px) minmax(0,1fr);gap:32px clamp(32px,6vw,84px);align-items:start}.about img{display:block;width:100%;height:auto}
+.about{display:grid;grid-template-columns:minmax(0,9fr) minmax(0,10fr);gap:32px clamp(28px,4.6vw,64px)}.about picture{display:block;position:relative}.about img{display:block;width:100%;height:auto}@media(min-width:801px){.about picture{min-height:600px}.about img{position:absolute;inset:0;height:100%;object-fit:cover;object-position:50% 40%}}
 .about .lead{font-size:20px;line-height:1.55}
 .jobs{margin-top:34px;display:grid;grid-template-columns:170px minmax(0,1fr);gap:0 24px}.jobs>*{padding:12px 0;border-top:1px solid var(--line)}.jobs dt{color:var(--soft)}.jobs b{font-weight:650}
 .case{margin-top:clamp(44px,5vw,68px)}.split{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px clamp(32px,6vw,84px);align-items:start}.split p{color:var(--soft)}
@@ -58,7 +68,7 @@ table{width:100%;border-collapse:collapse;margin-top:26px}th{text-align:left;fon
 .runin a,.band p a{padding:4px 0}.repos a{display:inline-block;padding:3px 0;color:var(--blue);font-weight:650}.repos a:hover{color:#b23c00}
 footer{background:var(--sky)}#links{display:flex;flex-wrap:wrap;gap:4px 30px;list-style:none;margin-top:16px;padding:0}#links a{display:inline-flex;align-items:center;min-height:44px;font-weight:650;font-size:19px}
 @media(max-width:800px){nav .in{gap:0 16px;font-size:16px}nav .wide{display:none}header .sub{font-size:17px}#yard{height:clamp(250px,calc(100vh - 440px),560px)}
-.status{display:block;min-height:5.4em}#more{display:block}.ctl{display:grid;grid-template-columns:1fr 1fr}.ctl:not(.open) .x{display:none}.about,.split,.top{grid-template-columns:minmax(0,1fr)}.about img{max-width:340px}.runin{columns:1}
+.status{display:block;min-height:5.4em}#more{display:block}.ctl{display:grid;grid-template-columns:1fr 1fr}.ctl:not(.open) .x{display:none}.about,.split,.top{grid-template-columns:minmax(0,1fr)}.runin{columns:1}
 .ways>div{grid-template-columns:minmax(0,1fr)}.ways button{justify-self:start}.jobs,.tools,.steps li{grid-template-columns:minmax(0,1fr)}.jobs dd,.tools dd{border-top:0;padding-top:0}.jobs dt,.tools dt{padding-bottom:0}
 table,tbody,tr,td{display:block}thead{position:absolute;clip-path:inset(50%);width:1px;height:1px;overflow:hidden}tr{border-bottom:1px solid var(--line);padding:11px 0}tbody{border-top:2px solid var(--ink)}td{border:0;padding:0}td.r{white-space:normal;font-weight:600}td+td{margin-top:4px}.ft td:nth-child(2)::before{content:"to "}}@media(min-width:801px){.ft td:nth-child(-n+2){white-space:nowrap}}
 @media(min-width:520px) and (max-width:800px){.ctl{grid-template-columns:repeat(4,1fr)}}
@@ -67,8 +77,8 @@ table,tbody,tr,td{display:block}thead{position:absolute;clip-path:inset(50%);wid
 </style></head><body>
 <nav aria-label="Main"><div class="in"><a class="me" href="#top">Pradeep G</a><a href="#about">About</a><a href="#work">Work</a><a class="wide" href="#deploys">Releases</a><a class="wide" href="#built">Built</a><a href="#code">Code</a><a href="#contact">Contact</a></div></nav>
 <header id="top">
-<div class="in"><h1>I'm Pradeep. I keep production afloat.</h1>
-<p class="sub">DevOps engineer in Chennai, handling platform, DevOps and IT single-handed. Immediate joiner.</p></div>
+<div class="in"><h1><span class="vh">Pradeep G, DevOps engineer</span><span id="head" aria-hidden="true"><span>Go on, break something. I'll fix it.</span></span></h1>
+<p class="sub">I'm Pradeep, a DevOps engineer in Chennai. I handle platform, DevOps and IT single-handed. Immediate joiner.</p></div>
 <canvas id="yard" tabindex="0" role="img" aria-label="A 3D container ship carrying 216 containers across an ocean, with Pradeep and a cat aboard. Pradeep dives in for lost containers and checks faulty ones. Arrow keys steer. The buttons below start each scene."></canvas>
 <div class="helm"><div class="in"><div class="status"><b id="count">216 of 216 containers running</b><p id="say" role="status">Move to steer. Click a container, the cat or the sea.</p></div>
 <div class="ctl" id="ctl"><button class="main" data-do="storm">Send a storm</button><button data-do="rolling">Rolling update</button><button data-do="whale">Call the whale</button><button id="more" aria-expanded="false" aria-controls="ctl">More</button><button class="x" data-do="bluegreen">Blue/green</button><button class="x" data-do="canary">Canary</button><button class="x" data-do="faulty">Shake a container</button><button class="x" id="pause">Pause</button></div></div></div>
@@ -76,14 +86,12 @@ table,tbody,tr,td{display:block}thead{position:absolute;clip-path:inset(50%);wid
 <main>
 <section class="band" id="about"><div class="in about"><picture><source srcset="pradeep.webp" type="image/webp"><img src="pradeep.jpg" width="900" height="1352" loading="lazy" decoding="async" alt="Pradeep G in a black shirt, standing in front of a clock tower and palm trees"></picture>
 <div><h2>About</h2>
-<p class="lead">I run the production Kubernetes platform behind a clinical AI product used by hospitals, along with its databases, pipelines, monitoring and security.</p>
-<p class="lead">From July to December 2026 that came to about 20 production releases. I also look after about 216 containers on three servers and about 140 company and client sites, more than 25 of them released by git push.</p>
-<p class="soft">My changes ship with a backup, a check and a way back. I write down how things work, so the next person can run them without me.</p>
+<p class="lead">I run the production Kubernetes platform behind a clinical AI product used by hospitals: its databases, pipelines, monitoring and security.</p>
+<p>I also look after about 216 containers on three servers and about 140 company and client sites, more than 25 of them released by git push. From July to December 2026 there were about 20 production releases. My changes ship with a backup, a check and a way back.</p>
 <dl class="jobs" id="experience">
-<dt>July 2025 to now</dt><dd><b>Junior DevOps Engineer</b>, Mittai Health Care Private Limited, Chennai. Healthcare software and AI products. I handle its platform, DevOps and IT.</dd>
-<dt>April to June 2025</dt><dd><b>DevOps Engineer Intern</b> at the same company, then called Medify Software. Hired from campus and made full-time within three months.</dd>
-<dt>2022 to 2025</dt><dd><b>B.E. Computer Science Engineering</b>, Annamalai University, Chidambaram</dd>
-<dt>Certification</dt><dd><b>Cloud Computing</b>, NPTEL, IIT Kharagpur</dd></dl></div></div></section>
+<dt>July 2025 to now</dt><dd><b>Junior DevOps Engineer</b>, Mittai Health Care Private Limited, Chennai</dd>
+<dt>April to June 2025</dt><dd><b>DevOps Engineer Intern</b> at the same company, then called Medify Software. Full-time within three months.</dd>
+<dt>2022 to 2025</dt><dd><b>B.E. Computer Science Engineering</b>, Annamalai University, Chidambaram</dd></dl></div></div></section>
 <section class="band" id="work" style="padding-top:0"><div class="in"><h2>Work</h2>
 <article class="case" style="margin-top:26px"><h3>Vector search from 6.6 seconds to 79 milliseconds</h3>
 <div id="race"><div class="lane"><span>Before</span><i><b></b></i><output>6.60 s</output></div><div class="lane now"><span>After</span><i><b></b></i><output>0.08 s</output></div><button id="racego">Race them in real time</button></div>
@@ -173,13 +181,25 @@ table,tbody,tr,td{display:block}thead{position:absolute;clip-path:inset(50%);wid
 {
 const $=i=>document.getElementById(i),all=q=>document.querySelectorAll(q),still=matchMedia('(prefers-reduced-motion:reduce)');
 
+// headline: words are lowered like containers, float, and follow whatever is happening on the ship
+const head=(()=>{const box=$('head'),idle=["Go on, break something. I'll fix it.",'Search took 6.6 s. Now it takes 79 ms.',"Wipe the database. I'll bring it back.",'14 load balancers became one.'],
+  scenes={storm:'Servers overboard? I go in.',rolling:'216 updates. The ship never stops.',whale:'Something big? Let it come.',bluegreen:'Two versions. One clean switch.',canary:'Try it on a few. Then ship it.',faulty:"One's about to blow. I'm on it."};
+  let k=0,mode='',held=false,over=false,seen=true,from=0;
+  const line=t=>{const l=document.createElement('span');t.split(' ').forEach((w,n)=>{const i=document.createElement('i'),b=document.createElement('b');i.style.setProperty('--n',n);b.textContent=w;i.append(b);i.onpointerenter=()=>{if(l.className)return;i.classList.remove('hop');void i.offsetWidth;i.classList.add('hop')};l.append(i,' ')});return l};
+  const show=t=>{const old=box.querySelector(':scope>:not(.ghost):not(.out)');if(old){old.className='out';setTimeout(()=>old.remove(),still.matches?0:640)}const add=()=>box.append(line(t));old&&!still.matches?setTimeout(()=>{box.querySelectorAll(':scope>:not(.ghost):not(.out)').forEach(e=>e.remove());add()},230):add()};
+  const tick=()=>{if(held||document.hidden)return;if(mode){if(performance.now()-from<4500||(mode!=='whale'&&yard&&yard.busy))return;mode='';box.classList.remove('rough')}else if(over||!seen||still.matches||performance.now()-from<5200)return;from=performance.now();show(idle[k=(k+1)%idle.length])};
+  [...idle,...Object.values(scenes)].forEach(t=>{const g=document.createElement('span');g.className='ghost';g.textContent=t;box.append(g)});
+  box.querySelector(':scope>span').remove();show(idle[0]);from=performance.now();setInterval(tick,400);
+  box.onpointerenter=()=>over=true;box.onpointerleave=()=>over=false;new IntersectionObserver(e=>seen=e[0].isIntersecting).observe(box);
+  return{scene(n){if(!scenes[n])return;mode=n;from=performance.now();box.classList.toggle('rough',n==='storm');show(scenes[n])},hold(p){held=p;box.classList.toggle('held',p)}}})();
+
 // 3D ship: loaded after the text is on screen
 let yard=null,skyNow='#cbe4fb';const say=t=>$('say').textContent=t;
 const fail=()=>{$('yard').classList.add('off');all('.ctl,[data-show]').forEach(e=>e.style.display='none');say('216 containers across three servers.')};
-const boot=()=>{const s=document.createElement('script');s.src='three.min.js';s.onerror=fail;s.onload=()=>{try{yard=startSea({canvas:$('yard'),say,count:$('count'),still,onsky:c=>{if(c!==skyNow){skyNow=c;$('top').style.background=c;document.querySelector('nav').style.background=c}}});yard.onpause=p=>$('pause').textContent=p?'Play':'Pause';$('pause').hidden=still.matches}catch(e){console.error(e);fail()}};document.head.append(s)};
+const boot=()=>{const s=document.createElement('script');s.src='three.min.js';s.onerror=fail;s.onload=()=>{try{yard=startSea({canvas:$('yard'),say,count:$('count'),still,onsky:c=>{if(c!==skyNow){skyNow=c;$('top').style.background=c;document.querySelector('nav').style.background=c}}});yard.onpause=p=>{$('pause').textContent=p?'Play':'Pause';head.hold(p)};$('pause').hidden=still.matches}catch(e){console.error(e);fail()}};document.head.append(s)};
 requestAnimationFrame(()=>setTimeout(boot,0));
-all('[data-do]').forEach(b=>b.onclick=()=>yard&&yard[b.dataset.do]());
-all('[data-show]').forEach(b=>b.onclick=()=>{if(!yard)return;$('top').scrollIntoView();setTimeout(()=>yard[b.dataset.show](),still.matches?0:900)});
+all('[data-do]').forEach(b=>b.onclick=()=>{if(!yard)return;const free=!yard.busy;yard[b.dataset.do]();if(free)head.scene(b.dataset.do)});
+all('[data-show]').forEach(b=>b.onclick=()=>{if(!yard)return;$('top').scrollIntoView();setTimeout(()=>{const free=!yard.busy;yard[b.dataset.show]();if(free)head.scene(b.dataset.show)},still.matches?0:900)});
 $('pause').onclick=()=>yard&&yard.pause(!yard.paused);
 $('more').onclick=()=>{const on=$('ctl').classList.toggle('open');$('more').setAttribute('aria-expanded',on);$('more').textContent=on?'Less':'More'};
 
